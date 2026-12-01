@@ -1,5 +1,5 @@
 {
-	"version": 1,
+	"version": 2,
 	"stages": [
 		{
 			"name": "Bethlehem",
@@ -323,6 +323,30 @@
 				{"e": "shade", "first": 12.0, "every": 26.0, "mag": 1.2},
 				{"e": "dragon", "first": 0.0, "every": 0.0, "at": 0.95},
 				{"e": "demon", "first": 0.0, "every": 45.0, "at": 0.6}
+			]
+		},
+		{
+			"name": "Emmaus",
+			"lat": 31.839,
+			"lon": 34.989,
+			"label": "left",
+			"fold": "basilica",
+			"den": "tombs",
+			"blurb": "Where He was known in the breaking of bread",
+			"saint": "patrick",
+			"den_hp": 11000,
+			"fold_hp": 4800,
+			"wool": 1600,
+			"sky": "e8945a",
+			"grass": "5a8a44",
+			"hills": "6a4a3a",
+			"verse": "\"Did not our heart burn within us, while he talked with us by the way,\nand while he opened to us the scriptures?\"\n— Luke 24:32",
+			"spawns": [
+				{"e": "wolf", "first": 2.0, "every": 6.0, "mag": 1.5},
+				{"e": "imp", "first": 8.0, "every": 9.0, "mag": 1.5},
+				{"e": "alpha", "first": 30.0, "every": 35.0, "mag": 1.3},
+				{"e": "shade", "first": 20.0, "every": 28.0, "mag": 1.3},
+				{"e": "demon", "first": 0.0, "every": 40.0, "at": 0.5, "mag": 1.3}
 			]
 		}
 	]
