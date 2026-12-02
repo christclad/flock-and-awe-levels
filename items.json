@@ -1,0 +1,41 @@
+{
+	"version": 1,
+	"armour": {
+		"max_level": 5,
+		"cost": [500, 1000, 2000, 3500, 5000],
+		"pieces": [
+			{"id": "belt", "name": "Belt of Truth", "unlock": 2,
+				"verse": "\"Stand therefore, having your loins girt about with truth\" (Eph 6:14)",
+				"per_level": {"knock_less": 0.12, "hp": 0.04}},
+			{"id": "breastplate", "name": "Breastplate of Righteousness", "unlock": 4,
+				"verse": "\"...and having on the breastplate of righteousness\" (Eph 6:14)",
+				"per_level": {"harm_less": 0.07}},
+			{"id": "shoes", "name": "Shoes of Peace", "unlock": 6,
+				"verse": "\"...your feet shod with the preparation of the gospel of peace\" (Eph 6:15)",
+				"per_level": {"speed": 0.08}},
+			{"id": "shield", "name": "Shield of Faith", "unlock": 8,
+				"verse": "\"...quench all the fiery darts of the wicked\" (Eph 6:16)",
+				"per_level": {"block": 0.05, "block_fiery": 0.12}},
+			{"id": "helmet", "name": "Helmet of Salvation", "unlock": 10,
+				"verse": "\"And take the helmet of salvation\" (Eph 6:17)",
+				"per_level": {"revive": 0.08}},
+			{"id": "sword", "name": "Sword of the Spirit", "unlock": 12,
+				"verse": "\"...and the sword of the Spirit, which is the word of God\" (Eph 6:17)",
+				"per_level": {"throw_speed": 0.08}}
+		]
+	},
+	"supplies": [
+		{"id": "manna", "name": "Manna", "cost": 150, "unlock": 1, "ref": "Exodus 16",
+			"about": "Start with a full purse of Blessings.",
+			"effects": {"full_purse": true}},
+		{"id": "oil", "name": "Oil for the Lamp", "cost": 200, "unlock": 3, "ref": "Matthew 25",
+			"about": "Your Saint is ready from the start.",
+			"effects": {"saint_ready": true}},
+		{"id": "loaves", "name": "Loaves and Fishes", "cost": 250, "unlock": 5, "ref": "John 6",
+			"about": "Sheep cost a quarter less to send.",
+			"effects": {"sheep_cost": 0.75}},
+		{"id": "trumpet", "name": "Trumpet of Jericho", "cost": 150, "unlock": 1, "ref": "Joshua 6",
+			"about": "The Bell starts ready and fills faster.",
+			"effects": {"bell_ready": true, "bell_fill": 1.5}}
+	]
+}
