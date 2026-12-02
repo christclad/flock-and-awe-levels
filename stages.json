@@ -1,5 +1,5 @@
 {
-	"version": 2,
+	"version": 3,
 	"stages": [
 		{
 			"name": "Bethlehem",
@@ -347,6 +347,176 @@
 				{"e": "alpha", "first": 30.0, "every": 35.0, "mag": 1.3},
 				{"e": "shade", "first": 20.0, "every": 28.0, "mag": 1.3},
 				{"e": "demon", "first": 0.0, "every": 40.0, "at": 0.5, "mag": 1.3}
+			]
+		},
+		{
+			"name": "Samaria",
+			"lat": 32.276,
+			"lon": 35.193,
+			"label": "left",
+			"fold": "wood",
+			"den": "temple",
+			"blurb": "Where Philip preached, and there was great joy",
+			"saint": "benedict",
+			"den_hp": 11500,
+			"fold_hp": 4900,
+			"wool": 1650,
+			"sky": "9ccfee",
+			"grass": "6aa84f",
+			"hills": "4f7f45",
+			"verse": "\"Then Philip went down to the city of Samaria, and preached Christ unto them.\nAnd there was great joy in that city.\"\n— Acts 8:5,8",
+			"spawns": [
+				{"e": "imp", "first": 2.0, "every": 6.0, "mag": 1.5},
+				{"e": "wolf", "first": 6.0, "every": 8.0, "mag": 1.5},
+				{"e": "shade", "first": 18.0, "every": 24.0, "mag": 1.3},
+				{"e": "alpha", "first": 35.0, "every": 40.0, "mag": 1.3},
+				{"e": "demon", "first": 0.0, "every": 0.0, "at": 0.5, "mag": 1.4}
+			]
+		},
+		{
+			"name": "Road to Gaza",
+			"lat": 31.62,
+			"lon": 34.78,
+			"label": "right",
+			"fold": "chapel",
+			"den": "pit",
+			"blurb": "Where the Ethiopian went on his way rejoicing",
+			"saint": "francis",
+			"den_hp": 12000,
+			"fold_hp": 5000,
+			"wool": 1700,
+			"sky": "f2d9a2",
+			"grass": "c9a860",
+			"hills": "a3834f",
+			"verse": "\"And when they were come up out of the water, the Spirit of the Lord caught away Philip,\nthat the eunuch saw him no more: and he went on his way rejoicing.\"\n— Acts 8:39",
+			"spawns": [
+				{"e": "pup", "first": 2.0, "every": 4.0, "mag": 1.8},
+				{"e": "imp", "first": 6.0, "every": 8.0, "mag": 1.5},
+				{"e": "wolf", "first": 8.0, "every": 9.0, "mag": 1.6},
+				{"e": "alpha", "first": 25.0, "every": 30.0, "mag": 1.4},
+				{"e": "shade", "first": 15.0, "every": 26.0, "mag": 1.4},
+				{"e": "alpha", "first": 0.0, "every": 0.0, "at": 0.6, "mag": 1.6},
+				{"e": "wolf", "first": 0.0, "every": 5.0, "at": 0.3, "mag": 1.6, "max": 8}
+			]
+		},
+		{
+			"name": "Azotus",
+			"lat": 31.8,
+			"lon": 34.65,
+			"label": "right",
+			"fold": "tower",
+			"den": "temple",
+			"blurb": "Where Philip was found, preaching in all the cities",
+			"saint": "michael",
+			"den_hp": 12500,
+			"fold_hp": 5100,
+			"wool": 1750,
+			"sky": "a8d8f2",
+			"grass": "7aa850",
+			"hills": "4a7a58",
+			"verse": "\"But Philip was found at Azotus: and passing through he preached in all the cities,\ntill he came to Caesarea.\"\n— Acts 8:40",
+			"spawns": [
+				{"e": "imp", "first": 2.0, "every": 5.0, "mag": 1.6},
+				{"e": "shade", "first": 12.0, "every": 28.0, "mag": 1.4},
+				{"e": "demon", "first": 35.0, "every": 60.0, "mag": 1.3},
+				{"e": "imp", "first": 0.0, "every": 5.0, "at": 0.5, "mag": 1.5, "max": 6}
+			]
+		},
+		{
+			"name": "Lydda",
+			"lat": 31.95,
+			"lon": 34.89,
+			"label": "left",
+			"fold": "dome",
+			"den": "cave",
+			"blurb": "Where Peter said to Aeneas, Arise",
+			"saint": "joan",
+			"den_hp": 13000,
+			"fold_hp": 5200,
+			"wool": 1800,
+			"sky": "b4dcf2",
+			"grass": "6c9e48",
+			"hills": "5c7c42",
+			"verse": "\"And Peter said unto him, Aeneas, Jesus Christ maketh thee whole:\narise, and make thy bed. And he arose immediately.\"\n— Acts 9:34",
+			"spawns": [
+				{"e": "wolf", "first": 2.0, "every": 6.0, "mag": 1.7},
+				{"e": "imp", "first": 5.0, "every": 8.0, "mag": 1.6},
+				{"e": "alpha", "first": 20.0, "every": 26.0, "mag": 1.5},
+				{"e": "shade", "first": 15.0, "every": 20.0, "mag": 1.4},
+				{"e": "demon", "first": 0.0, "every": 0.0, "at": 0.5, "mag": 1.5}
+			]
+		},
+		{
+			"name": "Joppa",
+			"lat": 32.054,
+			"lon": 34.752,
+			"label": "right",
+			"fold": "basilica",
+			"den": "tombs",
+			"blurb": "Where Tabitha opened her eyes",
+			"saint": "patrick",
+			"den_hp": 13500,
+			"fold_hp": 5300,
+			"wool": 1850,
+			"sky": "7cc2e8",
+			"grass": "8ab060",
+			"hills": "3a6a8a",
+			"verse": "\"And turning him to the body said, Tabitha, arise.\nAnd she opened her eyes: and when she saw Peter, she sat up.\"\n— Acts 9:40",
+			"spawns": [
+				{"e": "imp", "first": 2.0, "every": 9.0, "mag": 1.6},
+				{"e": "wolf", "first": 5.0, "every": 11.0, "mag": 1.6},
+				{"e": "shade", "first": 14.0, "every": 34.0, "mag": 1.4},
+				{"e": "demon", "first": 35.0, "every": 70.0, "mag": 1.3},
+				{"e": "alpha", "first": 0.0, "every": 0.0, "at": 0.7, "mag": 1.6}
+			]
+		},
+		{
+			"name": "Caesarea",
+			"lat": 32.5,
+			"lon": 34.89,
+			"label": "right",
+			"fold": "cathedral",
+			"den": "tower",
+			"blurb": "Where the Good News came to every nation",
+			"saint": "michael",
+			"den_hp": 14500,
+			"fold_hp": 5500,
+			"wool": 1950,
+			"sky": "f2b984",
+			"grass": "7a9a50",
+			"hills": "8a8a9a",
+			"verse": "\"Of a truth I perceive that God is no respecter of persons:\nBut in every nation he that feareth him, and worketh righteousness, is accepted with him.\"\n— Acts 10:34-35",
+			"spawns": [
+				{"e": "wolf", "first": 2.0, "every": 9.0, "mag": 1.7},
+				{"e": "imp", "first": 5.0, "every": 10.0, "mag": 1.7},
+				{"e": "alpha", "first": 22.0, "every": 34.0, "mag": 1.5},
+				{"e": "shade", "first": 14.0, "every": 32.0, "mag": 1.4},
+				{"e": "demon", "first": 40.0, "every": 55.0, "mag": 1.4}
+			]
+		},
+		{
+			"name": "Tyre",
+			"lat": 33.27,
+			"lon": 35.2,
+			"label": "right",
+			"fold": "wood",
+			"den": "pit",
+			"blurb": "Where the church knelt on the shore and prayed",
+			"saint": "francis",
+			"den_hp": 15000,
+			"fold_hp": 5800,
+			"wool": 2100,
+			"sky": "34466e",
+			"grass": "587a4a",
+			"hills": "243656",
+			"verse": "\"And they all brought us on our way, with wives and children, till we were out of the city:\nand we kneeled down on the shore, and prayed.\"\n— Acts 21:5",
+			"spawns": [
+				{"e": "imp", "first": 2.0, "every": 6.0, "mag": 1.8},
+				{"e": "wolf", "first": 4.0, "every": 6.0, "mag": 1.8},
+				{"e": "shade", "first": 15.0, "every": 24.0, "mag": 1.5},
+				{"e": "alpha", "first": 25.0, "every": 35.0, "mag": 1.6},
+				{"e": "dragon", "first": 0.0, "every": 0.0, "at": 0.9, "mag": 1.1},
+				{"e": "demon", "first": 0.0, "every": 50.0, "at": 0.5, "mag": 1.5}
 			]
 		}
 	]
