@@ -1,5 +1,5 @@
 {
-	"version": 3,
+	"version": 4,
 	"stages": [
 		{
 			"name": "Bethlehem",
@@ -85,6 +85,7 @@
 			"sky": "9ad0f0",
 			"grass": "5f9a46",
 			"hills": "4a7a5a",
+			"water": "river",
 			"verse": "\"And Jesus, when he was baptized, went up straightway out of the water:\nand, lo, the heavens were opened unto him.\"\n— Matthew 3:16",
 			"spawns": [
 				{"e": "imp", "first": 3.0, "every": 6.5, "mag": 1.2},
@@ -131,6 +132,7 @@
 			"sky": "a0d0f0",
 			"grass": "5aa04a",
 			"hills": "4a7a6a",
+			"water": "lake",
 			"verse": "\"I say unto thee, Arise, and take up thy bed,\nand go thy way into thine house.\"\n— Mark 2:11",
 			"spawns": [
 				{"e": "imp", "first": 2.0, "every": 5.5, "mag": 1.2},
@@ -154,6 +156,7 @@
 			"sky": "8ab8d8",
 			"grass": "5f9a46",
 			"hills": "4a6a7a",
+			"water": "lake",
 			"verse": "\"And he arose, and rebuked the wind, and said unto the sea, Peace, be still.\nAnd the wind ceased, and there was a great calm.\"\n— Mark 4:39",
 			"spawns": [
 				{"e": "imp", "first": 2.0, "every": 5.5},
@@ -177,6 +180,7 @@
 			"sky": "4a5070",
 			"grass": "3f7a3f",
 			"hills": "2a3a30",
+			"water": "lake",
 			"verse": "\"And he asked him, What is thy name? And he answered, saying,\nMy name is Legion: for we are many.\"\n— Mark 5:9",
 			"spawns": [
 				{"e": "imp", "first": 2.0, "every": 7.0, "mag": 1.15},
@@ -414,6 +418,7 @@
 			"sky": "a8d8f2",
 			"grass": "7aa850",
 			"hills": "4a7a58",
+			"water": "sea",
 			"verse": "\"But Philip was found at Azotus: and passing through he preached in all the cities,\ntill he came to Caesarea.\"\n— Acts 8:40",
 			"spawns": [
 				{"e": "imp", "first": 2.0, "every": 5.0, "mag": 1.6},
@@ -461,6 +466,7 @@
 			"sky": "7cc2e8",
 			"grass": "8ab060",
 			"hills": "3a6a8a",
+			"water": "sea",
 			"verse": "\"And turning him to the body said, Tabitha, arise.\nAnd she opened her eyes: and when she saw Peter, she sat up.\"\n— Acts 9:40",
 			"spawns": [
 				{"e": "imp", "first": 2.0, "every": 9.0, "mag": 1.6},
@@ -485,6 +491,7 @@
 			"sky": "f2b984",
 			"grass": "7a9a50",
 			"hills": "8a8a9a",
+			"water": "sea",
 			"verse": "\"Of a truth I perceive that God is no respecter of persons:\nBut in every nation he that feareth him, and worketh righteousness, is accepted with him.\"\n— Acts 10:34-35",
 			"spawns": [
 				{"e": "wolf", "first": 2.0, "every": 9.0, "mag": 1.7},
@@ -509,6 +516,7 @@
 			"sky": "34466e",
 			"grass": "587a4a",
 			"hills": "243656",
+			"water": "sea",
 			"verse": "\"And they all brought us on our way, with wives and children, till we were out of the city:\nand we kneeled down on the shore, and prayed.\"\n— Acts 21:5",
 			"spawns": [
 				{"e": "imp", "first": 2.0, "every": 6.0, "mag": 1.8},
